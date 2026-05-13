@@ -1,0 +1,33 @@
+<div class="calculadora">
+
+  <app-pantalla [valor]="pantalla"></app-pantalla>
+
+  <div class="fila">
+    <app-boton texto="7" (clickBoton)="agregar($event)"></app-boton>
+    <app-boton texto="8" (clickBoton)="agregar($event)"></app-boton>
+    <app-boton texto="9" (clickBoton)="agregar($event)"></app-boton>
+    <app-boton texto="/" (clickBoton)="agregar($event)"></app-boton>
+  </div>
+
+  <div class="fila">
+    <app-boton texto="4" (clickBoton)="agregar($event)"></app-boton>
+    <app-boton texto="5" (clickBoton)="agregar($event)"></app-boton>
+    <app-boton texto="6" (clickBoton)="agregar($event)"></app-boton>
+    <app-boton texto="*" (clickBoton)="agregar($event)"></app-boton>
+  </div>
+
+  <div class="fila">
+    <app-boton texto="1" (clickBoton)="agregar($event)"></app-boton>
+    <app-boton texto="2" (clickBoton)="agregar($event)"></app-boton>
+    <app-boton texto="3" (clickBoton)="agregar($event)"></app-boton>
+    <app-boton texto="-" (clickBoton)="agregar($event)"></app-boton>
+  </div>
+
+  <div class="fila">
+    <app-boton texto="0" (clickBoton)="agregar($event)"></app-boton>
+    <app-boton texto="C" (clickBoton)="limpiar()"></app-boton>
+    <app-boton texto="=" (clickBoton)="calcular()"></app-boton>
+    <app-boton texto="+" (clickBoton)="agregar($event)"></app-boton>
+  </div>
+
+</div>
