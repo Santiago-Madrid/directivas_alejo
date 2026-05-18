@@ -1,0 +1,23 @@
+<main>
+
+  <p *ngIf="estadoActual === 'pendiente'">No hay datos cargados.</p>
+
+  <p *ngIf="estadoActual === 'cargando'">Cargando</p>
+
+  <ul *ngIf="estadoActual === 'exito'">
+    <li *ngFor="let nombre of nombres">{{ nombre }}</li>
+  </ul>
+
+  <button
+    [disabled]="estadoActual === 'cargando'"
+    (click)="gestionarAccion()"
+    [ngClass]="{
+      'btn-cargar':   estadoActual === 'pendiente',
+      'btn-cargando': estadoActual === 'cargando',
+      'btn-borrar':   estadoActual === 'exito'
+    }"
+  >
+    {{ estadoActual === 'cargando' ? 'Cargando...' : estadoActual === 'exito'    ? 'Borrar'       : 'Cargar' }}
+  </button>
+
+</main>
