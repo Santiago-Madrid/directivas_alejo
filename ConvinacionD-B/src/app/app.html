@@ -1,0 +1,10 @@
+<div class="contenedor-principal">
+
+  <app-cuadrado [colorFondo]="colorActual"></app-cuadrado>
+
+  <div class="contenedor-botones">
+    <app-boton *ngFor="let dato of datos" [color]="dato.color" [nombre]="dato.nombre" (clickBtn)="cambiarColorDelCuadrado($event)">
+    </app-boton>
+  </div>
+
+</div>
